@@ -10,6 +10,7 @@ PER_PAGE = 20
 TIMEOUT = (3.05, 10)          # (qoşulma, oxuma) saniyə
 BRONZE = ROOT / "bronze"
 SILVER = ROOT / "silver"
+GOLD = ROOT / "gold"
 DB_PATH = ROOT / "gold.db"
 LOG_FILE = ROOT / "logs" / "pipeline.log"
 PM25_LIMIT = 35.0

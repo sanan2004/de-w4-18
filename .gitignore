@@ -1,6 +1,7 @@
 .venv/
 bronze/
 silver/
+gold/
 *.db
 .env
 __pycache__/

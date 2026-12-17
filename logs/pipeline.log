@@ -1,0 +1,187 @@
+2026-12-17 22:20:04,764 INFO RUN_START date=2026-11-01 stage=all
+2026-12-17 22:20:04,772 INFO HTTP date=2026-11-01 page=1 attempt=1 status=200 ms=6
+2026-12-17 22:20:04,780 INFO HTTP date=2026-11-01 page=2 attempt=1 status=200 ms=5
+2026-12-17 22:20:04,780 INFO HTTP date=2026-11-01 page=3 attempt=1 status=503 ms=4
+2026-12-17 22:20:04,780 WARNING RETRY date=2026-11-01 page=3 attempt=1 reason=503 wait=0.64 retry_after=None
+2026-12-17 22:20:05,443 INFO HTTP date=2026-11-01 page=3 attempt=2 status=200 ms=17
+2026-12-17 22:20:05,475 INFO HTTP date=2026-11-01 page=4 attempt=1 status=200 ms=28
+2026-12-17 22:20:05,491 INFO HTTP date=2026-11-01 page=5 attempt=1 status=200 ms=14
+2026-12-17 22:20:05,496 INFO HTTP date=2026-11-01 page=6 attempt=1 status=503 ms=3
+2026-12-17 22:20:05,496 WARNING RETRY date=2026-11-01 page=6 attempt=1 reason=503 wait=0.50 retry_after=None
+2026-12-17 22:20:06,013 INFO HTTP date=2026-11-01 page=6 attempt=2 status=200 ms=15
+2026-12-17 22:20:06,029 INFO HTTP date=2026-11-01 page=7 attempt=1 status=200 ms=14
+2026-12-17 22:20:06,029 INFO EXTRACT_DONE date=2026-11-01 pages=6 rows=120
+2026-12-17 22:20:06,109 INFO SILVER date=2026-11-01 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:06,123 INFO GOLD date=2026-11-01 rows=5
+2026-12-17 22:20:06,148 INFO LOAD day=2026-11-01 upserted=5 count_before=0 count_after=5
+2026-12-17 22:20:06,148 INFO RUN_OK date=2026-11-01
+2026-12-17 22:20:07,609 INFO RUN_START date=2026-11-02 stage=all
+2026-12-17 22:20:07,625 INFO HTTP date=2026-11-02 page=1 attempt=1 status=429 ms=11
+2026-12-17 22:20:07,625 WARNING RETRY date=2026-11-02 page=1 attempt=1 reason=429 wait=2.39 retry_after=2.0
+2026-12-17 22:20:10,028 INFO HTTP date=2026-11-02 page=1 attempt=2 status=503 ms=12
+2026-12-17 22:20:10,028 WARNING RETRY date=2026-11-02 page=1 attempt=2 reason=503 wait=1.39 retry_after=None
+2026-12-17 22:20:11,422 INFO HTTP date=2026-11-02 page=1 attempt=3 status=200 ms=3
+2026-12-17 22:20:11,429 INFO HTTP date=2026-11-02 page=2 attempt=1 status=503 ms=4
+2026-12-17 22:20:11,429 WARNING RETRY date=2026-11-02 page=2 attempt=1 reason=503 wait=0.99 retry_after=None
+2026-12-17 22:20:12,439 INFO HTTP date=2026-11-02 page=2 attempt=2 status=200 ms=17
+2026-12-17 22:20:12,447 INFO HTTP date=2026-11-02 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:12,467 INFO HTTP date=2026-11-02 page=4 attempt=1 status=429 ms=16
+2026-12-17 22:20:12,467 WARNING RETRY date=2026-11-02 page=4 attempt=1 reason=429 wait=2.18 retry_after=2.0
+2026-12-17 22:20:14,670 INFO HTTP date=2026-11-02 page=4 attempt=2 status=200 ms=20
+2026-12-17 22:20:14,670 INFO HTTP date=2026-11-02 page=5 attempt=1 status=200 ms=4
+2026-12-17 22:20:14,686 INFO HTTP date=2026-11-02 page=6 attempt=1 status=429 ms=5
+2026-12-17 22:20:14,686 WARNING RETRY date=2026-11-02 page=6 attempt=1 reason=429 wait=2.28 retry_after=2.0
+2026-12-17 22:20:16,970 INFO HTTP date=2026-11-02 page=6 attempt=2 status=200 ms=4
+2026-12-17 22:20:16,981 INFO HTTP date=2026-11-02 page=7 attempt=1 status=200 ms=5
+2026-12-17 22:20:16,981 INFO EXTRACT_DONE date=2026-11-02 pages=6 rows=120
+2026-12-17 22:20:17,064 INFO SILVER date=2026-11-02 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:17,080 INFO GOLD date=2026-11-02 rows=5
+2026-12-17 22:20:17,082 INFO LOAD day=2026-11-02 upserted=5 count_before=5 count_after=10
+2026-12-17 22:20:17,082 INFO RUN_OK date=2026-11-02
+2026-12-17 22:20:18,491 INFO RUN_START date=2026-11-03 stage=all
+2026-12-17 22:20:18,497 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=5
+2026-12-17 22:20:18,502 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=3
+2026-12-17 22:20:18,502 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=4
+2026-12-17 22:20:18,516 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 ms=4
+2026-12-17 22:20:18,547 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 ms=27
+2026-12-17 22:20:18,554 INFO HTTP date=2026-11-03 page=6 attempt=1 status=200 ms=5
+2026-12-17 22:20:18,563 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=5
+2026-12-17 22:20:18,563 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
+2026-12-17 22:20:18,616 INFO SILVER date=2026-11-03 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:18,624 INFO GOLD date=2026-11-03 rows=5
+2026-12-17 22:20:18,628 INFO LOAD day=2026-11-03 upserted=5 count_before=10 count_after=15
+2026-12-17 22:20:18,628 INFO RUN_OK date=2026-11-03
+2026-12-17 22:20:19,995 INFO RUN_START date=2026-11-04 stage=all
+2026-12-17 22:20:20,004 INFO HTTP date=2026-11-04 page=1 attempt=1 status=200 ms=6
+2026-12-17 22:20:20,020 INFO HTTP date=2026-11-04 page=2 attempt=1 status=200 ms=14
+2026-12-17 22:20:20,020 INFO HTTP date=2026-11-04 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:20,036 INFO HTTP date=2026-11-04 page=4 attempt=1 status=200 ms=3
+2026-12-17 22:20:20,052 INFO HTTP date=2026-11-04 page=5 attempt=1 status=429 ms=15
+2026-12-17 22:20:20,052 WARNING RETRY date=2026-11-04 page=5 attempt=1 reason=429 wait=2.00 retry_after=2.0
+2026-12-17 22:20:22,060 INFO HTTP date=2026-11-04 page=5 attempt=2 status=200 ms=3
+2026-12-17 22:20:22,067 INFO HTTP date=2026-11-04 page=6 attempt=1 status=200 ms=4
+2026-12-17 22:20:22,070 INFO HTTP date=2026-11-04 page=7 attempt=1 status=503 ms=4
+2026-12-17 22:20:22,070 WARNING RETRY date=2026-11-04 page=7 attempt=1 reason=503 wait=0.70 retry_after=None
+2026-12-17 22:20:22,796 INFO HTTP date=2026-11-04 page=7 attempt=2 status=200 ms=19
+2026-12-17 22:20:22,796 INFO EXTRACT_DONE date=2026-11-04 pages=6 rows=120
+2026-12-17 22:20:22,890 INFO SILVER date=2026-11-04 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:22,906 INFO GOLD date=2026-11-04 rows=5
+2026-12-17 22:20:22,906 INFO LOAD day=2026-11-04 upserted=5 count_before=15 count_after=20
+2026-12-17 22:20:22,906 INFO RUN_OK date=2026-11-04
+2026-12-17 22:20:24,307 INFO RUN_START date=2026-11-05 stage=all
+2026-12-17 22:20:24,313 INFO HTTP date=2026-11-05 page=1 attempt=1 status=503 ms=7
+2026-12-17 22:20:24,315 WARNING RETRY date=2026-11-05 page=1 attempt=1 reason=503 wait=0.59 retry_after=None
+2026-12-17 22:20:24,922 INFO HTTP date=2026-11-05 page=1 attempt=2 status=200 ms=19
+2026-12-17 22:20:24,922 INFO HTTP date=2026-11-05 page=2 attempt=1 status=503 ms=5
+2026-12-17 22:20:24,922 WARNING RETRY date=2026-11-05 page=2 attempt=1 reason=503 wait=0.53 retry_after=None
+2026-12-17 22:20:25,485 INFO HTTP date=2026-11-05 page=2 attempt=2 status=200 ms=18
+2026-12-17 22:20:25,501 INFO HTTP date=2026-11-05 page=3 attempt=1 status=200 ms=14
+2026-12-17 22:20:25,533 INFO HTTP date=2026-11-05 page=4 attempt=1 status=200 ms=29
+2026-12-17 22:20:25,533 INFO HTTP date=2026-11-05 page=5 attempt=1 status=200 ms=5
+2026-12-17 22:20:25,548 INFO HTTP date=2026-11-05 page=6 attempt=1 status=503 ms=4
+2026-12-17 22:20:25,548 WARNING RETRY date=2026-11-05 page=6 attempt=1 reason=503 wait=0.59 retry_after=None
+2026-12-17 22:20:26,145 INFO HTTP date=2026-11-05 page=6 attempt=2 status=200 ms=3
+2026-12-17 22:20:26,167 INFO HTTP date=2026-11-05 page=7 attempt=1 status=200 ms=17
+2026-12-17 22:20:26,167 INFO EXTRACT_DONE date=2026-11-05 pages=6 rows=120
+2026-12-17 22:20:26,246 INFO SILVER date=2026-11-05 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:26,246 INFO GOLD date=2026-11-05 rows=5
+2026-12-17 22:20:26,263 INFO LOAD day=2026-11-05 upserted=5 count_before=20 count_after=25
+2026-12-17 22:20:26,263 INFO RUN_OK date=2026-11-05
+2026-12-17 22:20:27,634 INFO RUN_START date=2026-11-06 stage=all
+2026-12-17 22:20:27,655 INFO HTTP date=2026-11-06 page=1 attempt=1 status=200 ms=21
+2026-12-17 22:20:27,670 INFO HTTP date=2026-11-06 page=2 attempt=1 status=200 ms=15
+2026-12-17 22:20:27,670 INFO HTTP date=2026-11-06 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:27,687 INFO HTTP date=2026-11-06 page=4 attempt=1 status=200 ms=5
+2026-12-17 22:20:27,687 INFO HTTP date=2026-11-06 page=5 attempt=1 status=200 ms=5
+2026-12-17 22:20:27,702 INFO HTTP date=2026-11-06 page=6 attempt=1 status=503 ms=4
+2026-12-17 22:20:27,702 WARNING RETRY date=2026-11-06 page=6 attempt=1 reason=503 wait=0.66 retry_after=None
+2026-12-17 22:20:28,371 INFO HTTP date=2026-11-06 page=6 attempt=2 status=200 ms=4
+2026-12-17 22:20:28,371 INFO HTTP date=2026-11-06 page=7 attempt=1 status=200 ms=4
+2026-12-17 22:20:28,371 INFO EXTRACT_DONE date=2026-11-06 pages=6 rows=120
+2026-12-17 22:20:28,466 INFO SILVER date=2026-11-06 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:28,466 INFO GOLD date=2026-11-06 rows=5
+2026-12-17 22:20:28,486 INFO LOAD day=2026-11-06 upserted=5 count_before=25 count_after=30
+2026-12-17 22:20:28,486 INFO RUN_OK date=2026-11-06
+2026-12-17 22:20:29,994 INFO RUN_START date=2026-11-07 stage=all
+2026-12-17 22:20:30,015 INFO HTTP date=2026-11-07 page=1 attempt=1 status=503 ms=19
+2026-12-17 22:20:30,015 WARNING RETRY date=2026-11-07 page=1 attempt=1 reason=503 wait=0.98 retry_after=None
+2026-12-17 22:20:31,021 INFO HTTP date=2026-11-07 page=1 attempt=2 status=200 ms=19
+2026-12-17 22:20:31,036 INFO HTTP date=2026-11-07 page=2 attempt=1 status=200 ms=15
+2026-12-17 22:20:31,036 INFO HTTP date=2026-11-07 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:31,052 INFO HTTP date=2026-11-07 page=4 attempt=1 status=200 ms=6
+2026-12-17 22:20:31,067 INFO HTTP date=2026-11-07 page=5 attempt=1 status=503 ms=8
+2026-12-17 22:20:31,067 WARNING RETRY date=2026-11-07 page=5 attempt=1 reason=503 wait=0.73 retry_after=None
+2026-12-17 22:20:31,826 INFO HTTP date=2026-11-07 page=5 attempt=2 status=200 ms=24
+2026-12-17 22:20:31,832 INFO HTTP date=2026-11-07 page=6 attempt=1 status=503 ms=4
+2026-12-17 22:20:31,832 WARNING RETRY date=2026-11-07 page=6 attempt=1 reason=503 wait=0.65 retry_after=None
+2026-12-17 22:20:32,502 INFO HTTP date=2026-11-07 page=6 attempt=2 status=200 ms=23
+2026-12-17 22:20:32,517 INFO HTTP date=2026-11-07 page=7 attempt=1 status=200 ms=13
+2026-12-17 22:20:32,517 INFO EXTRACT_DONE date=2026-11-07 pages=6 rows=120
+2026-12-17 22:20:32,616 INFO SILVER date=2026-11-07 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:32,628 INFO GOLD date=2026-11-07 rows=5
+2026-12-17 22:20:32,644 INFO LOAD day=2026-11-07 upserted=5 count_before=30 count_after=35
+2026-12-17 22:20:32,644 INFO RUN_OK date=2026-11-07
+2026-12-17 22:20:34,264 INFO RUN_START date=2026-11-03 stage=all
+2026-12-17 22:20:34,279 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=13
+2026-12-17 22:20:34,287 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=4
+2026-12-17 22:20:34,293 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=4
+2026-12-17 22:20:34,295 INFO HTTP date=2026-11-03 page=4 attempt=1 status=503 ms=4
+2026-12-17 22:20:34,295 WARNING RETRY date=2026-11-03 page=4 attempt=1 reason=503 wait=0.85 retry_after=None
+2026-12-17 22:20:35,173 INFO HTTP date=2026-11-03 page=4 attempt=2 status=200 ms=19
+2026-12-17 22:20:35,173 INFO HTTP date=2026-11-03 page=5 attempt=1 status=503 ms=4
+2026-12-17 22:20:35,173 WARNING RETRY date=2026-11-03 page=5 attempt=1 reason=503 wait=0.98 retry_after=None
+2026-12-17 22:20:36,180 INFO HTTP date=2026-11-03 page=5 attempt=2 status=200 ms=16
+2026-12-17 22:20:36,180 INFO HTTP date=2026-11-03 page=6 attempt=1 status=200 ms=5
+2026-12-17 22:20:36,195 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=4
+2026-12-17 22:20:36,195 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
+2026-12-17 22:20:36,244 INFO SILVER date=2026-11-03 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:36,259 INFO GOLD date=2026-11-03 rows=5
+2026-12-17 22:20:36,276 INFO LOAD day=2026-11-03 upserted=5 count_before=35 count_after=35
+2026-12-17 22:20:36,276 INFO RUN_OK date=2026-11-03
+2026-12-17 22:20:37,905 INFO RUN_START date=2026-11-03 stage=all
+2026-12-17 22:20:37,936 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=29
+2026-12-17 22:20:37,936 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=5
+2026-12-17 22:20:37,952 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:37,952 INFO HTTP date=2026-11-03 page=4 attempt=1 status=503 ms=4
+2026-12-17 22:20:37,952 WARNING RETRY date=2026-11-03 page=4 attempt=1 reason=503 wait=0.62 retry_after=None
+2026-12-17 22:20:38,593 INFO HTTP date=2026-11-03 page=4 attempt=2 status=200 ms=14
+2026-12-17 22:20:38,597 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 ms=4
+2026-12-17 22:20:38,606 INFO HTTP date=2026-11-03 page=6 attempt=1 status=200 ms=4
+2026-12-17 22:20:38,606 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=4
+2026-12-17 22:20:38,606 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
+2026-12-17 22:20:38,668 INFO SILVER date=2026-11-03 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:38,677 INFO GOLD date=2026-11-03 rows=5
+2026-12-17 22:20:38,685 INFO LOAD day=2026-11-03 upserted=5 count_before=35 count_after=35
+2026-12-17 22:20:38,685 INFO RUN_OK date=2026-11-03
+2026-12-17 22:20:54,141 INFO RUN_START date=2026-11-03 stage=all
+2026-12-17 22:20:54,146 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=7
+2026-12-17 22:20:54,153 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=4
+2026-12-17 22:20:54,160 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:54,160 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 ms=4
+2026-12-17 22:20:54,178 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 ms=5
+2026-12-17 22:20:54,178 INFO HTTP date=2026-11-03 page=6 attempt=1 status=200 ms=5
+2026-12-17 22:20:54,192 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=4
+2026-12-17 22:20:54,192 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
+2026-12-17 22:20:54,243 INFO SILVER date=2026-11-03 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:54,251 INFO GOLD date=2026-11-03 rows=5
+2026-12-17 22:20:54,259 INFO LOAD day=2026-11-03 upserted=5 count_before=35 count_after=35
+2026-12-17 22:20:54,259 INFO RUN_OK date=2026-11-03
+2026-12-17 22:20:54,264 INFO RUN_START date=2026-11-03 stage=all
+2026-12-17 22:20:54,287 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=24
+2026-12-17 22:20:54,290 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=4
+2026-12-17 22:20:54,299 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:20:54,303 INFO HTTP date=2026-11-03 page=4 attempt=1 status=429 ms=3
+2026-12-17 22:20:54,303 WARNING RETRY date=2026-11-03 page=4 attempt=1 reason=429 wait=2.25 retry_after=2.0
+2026-12-17 22:20:56,566 INFO HTTP date=2026-11-03 page=4 attempt=2 status=200 ms=3
+2026-12-17 22:20:56,568 INFO HTTP date=2026-11-03 page=5 attempt=1 status=503 ms=4
+2026-12-17 22:20:56,568 WARNING RETRY date=2026-11-03 page=5 attempt=1 reason=503 wait=0.85 retry_after=None
+2026-12-17 22:20:57,439 INFO HTTP date=2026-11-03 page=5 attempt=2 status=200 ms=13
+2026-12-17 22:20:57,439 INFO HTTP date=2026-11-03 page=6 attempt=1 status=503 ms=4
+2026-12-17 22:20:57,439 WARNING RETRY date=2026-11-03 page=6 attempt=1 reason=503 wait=0.99 retry_after=None
+2026-12-17 22:20:58,464 INFO HTTP date=2026-11-03 page=6 attempt=2 status=200 ms=25
+2026-12-17 22:20:58,466 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=5
+2026-12-17 22:20:58,466 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
+2026-12-17 22:20:58,479 INFO SILVER date=2026-11-03 rows_in=120 rows_out=120 null_dropped=0 wrong_day=0 duplicates=0
+2026-12-17 22:20:58,495 INFO GOLD date=2026-11-03 rows=5
+2026-12-17 22:20:58,511 INFO LOAD day=2026-11-03 upserted=5 count_before=35 count_after=35
+2026-12-17 22:20:58,511 INFO RUN_OK date=2026-11-03

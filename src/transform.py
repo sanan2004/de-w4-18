@@ -1,7 +1,7 @@
 """Transform: bronze (xam JSON) -> silver (Parquet, düzgün tiplər) -> gold (sensor × gün aqreqatı)."""
 import json
 import pandas as pd
-from .config import BRONZE, PM25_LIMIT, SILVER
+from .config import BRONZE, GOLD, PM25_LIMIT, SILVER
 from .log import get_logger
 
 log = get_logger()
@@ -38,4 +38,10 @@ def to_gold(df, date):
     return g
 
 def transform(date):
-    return to_gold(to_silver(date), date)
+    gold = to_gold(to_silver(date), date)
+    out = GOLD / f"date={date}"; out.mkdir(parents=True, exist_ok=True)
+    gold.to_parquet(out / "gold.parquet", index=False)      # Airflow task-ları arasında ötürmə üçün
+    return gold
+
+def read_gold(date):
+    return pd.read_parquet(GOLD / f"date={date}" / "gold.parquet")

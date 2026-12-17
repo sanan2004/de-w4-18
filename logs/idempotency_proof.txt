@@ -1,0 +1,3 @@
+COUNT(*) əvvəl      : 35
+1-ci təkrardan sonra: 35
+2-ci təkrardan sonra: 35
