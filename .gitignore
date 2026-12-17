@@ -1,0 +1,6 @@
+.venv/
+bronze/
+silver/
+*.db
+.env
+__pycache__/
