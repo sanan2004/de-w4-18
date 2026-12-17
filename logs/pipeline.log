@@ -1,2 +1,8 @@
-2026-12-17 22:18:45,559 INFO HTTP date=2026-11-03 page=1 status=200
-2026-12-17 22:18:47,632 INFO HTTP date=2026-11-03 page=2 status=503
+2026-12-17 22:19:05,132 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 ms=18
+2026-12-17 22:19:05,132 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 ms=5
+2026-12-17 22:19:05,147 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 ms=5
+2026-12-17 22:19:05,157 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 ms=4
+2026-12-17 22:19:05,163 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 ms=5
+2026-12-17 22:19:05,163 INFO HTTP date=2026-11-03 page=6 attempt=1 status=200 ms=5
+2026-12-17 22:19:05,179 INFO HTTP date=2026-11-03 page=7 attempt=1 status=200 ms=4
+2026-12-17 22:19:05,179 INFO EXTRACT_DONE date=2026-11-03 pages=6 rows=120
